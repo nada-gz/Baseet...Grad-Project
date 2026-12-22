@@ -21,7 +21,7 @@ Welcome to the official repository for **Baseet**, a comprehensive technological
 ## 👥 The Team
 This project was developed as a Senior Project II for the Bachelor’s Degree in Information Technology and Computer Science at **Nile University** (Spring 2026), under the supervision of **Dr. Noha Gamal Eldin**.
 
-* **Hana Elgabry** – CV Engineer
+* **Hana Elgabry** – AI Engineer
 * **Khetam Mohamed** – AI R & D
 * **Mona Elsayed** – Software Developer
 * **Nada Zaki** – Software Developer
